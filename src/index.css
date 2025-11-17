@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  padding: 20px;
+}
+
+.bg-light {
+  background: #ffffff;
+  color: #333;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.bg-dark {
+  background: #222;
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.toggle-btn {
+  padding: 10px 18px;
+  border: none;
+  background: #4b7bec;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.toggle-btn:hover {
+  background: #3867d6;
+}
